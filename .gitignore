@@ -1,0 +1,7 @@
+#Folders
+.git/
+build/
+temp/
+data/outputs/
+.vscode/
+.cache/

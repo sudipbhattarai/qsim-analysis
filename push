@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# -*- coding: utf-8 -*-
+# vim: ai ts=4 sts=4 et sw=4 ft=sh
+# author : sudip
+# date   : 03/22/2024 06:55 ET
+
+pwd
+rsync -avP \
+    --exclude=outputs/ \
+    --exclude=build/ \
+    --exclude=temp/ \
+    --exclude=.vscode/ \
+    --exclude=.cache/ \
+    --exclude=.DS_Store \
+    --exclude=push \
+    ./ \
+    ifarm:~/moller/analysis/qsim-analysis/
